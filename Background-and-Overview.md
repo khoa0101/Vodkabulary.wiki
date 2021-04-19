@@ -1,0 +1,1 @@
+A MERN stack web application geared towards alcohol. Vodkabulary is a site that focuses on users posting their very own drink recipes, allowing others to vote and leave their own personal reviews. The highest upvoted drinks will be displayed on the trending page. 
